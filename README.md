@@ -42,6 +42,8 @@ A community-curated index to track and discover awesome AI-powered products. Thi
 - [SlidesAI.io](https://slidesai.io) - An AI Powered Text to Presentation Tool, Works with Google Slides
 - [Cathoven A.I.](https://www.cathoven.com) - AI tools for language teachers to design teaching materials
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Open-source animated whiteboard lesson playback and model benchmarks; recorded examples replay freely, while new lessons require model API keys.
 ## Developer
 
 - [Chat Data Prep](https://www.akkio.com/chat-data-prep) - data transformation using plain english
