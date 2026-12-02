@@ -52,6 +52,8 @@ A community-curated index to track and discover awesome AI-powered products. Thi
 - [Phind](https://phind.com/) - LLM-powered search engine for developers and technical questions
 - [Promptable.ai](https://promptable.ai/) - the ultimate workspace for prompt engineering
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Local short-video structure analysis and editable VFML project exports through CLI and MCP.
 ## Gaming, 3D, Motion
 
 - [Imagine 3D (by Luma AI)](https://captures.lumalabs.ai/imagine) - tool for prototyping 3D objects with text
