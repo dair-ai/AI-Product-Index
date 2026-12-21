@@ -42,6 +42,8 @@ A community-curated index to track and discover awesome AI-powered products. Thi
 - [SlidesAI.io](https://slidesai.io) - An AI Powered Text to Presentation Tool, Works with Google Slides
 - [Cathoven A.I.](https://www.cathoven.com) - AI tools for language teachers to design teaching materials
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - An open-source AI tutor skill with table-driven permissions, source-grounded study paths and quizzes; real-model generation requires user-provided API keys.
 ## Developer
 
 - [Chat Data Prep](https://www.akkio.com/chat-data-prep) - data transformation using plain english
