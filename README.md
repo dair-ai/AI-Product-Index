@@ -29,6 +29,7 @@ A community-curated index to track and discover awesome AI-powered products. Thi
 
 - [Interior AI](https://interiorai.com/) - interior design mockups and virtual staging
 - [stockimg.ai](https://stockimg.ai/) - AI-powered designs
+- [VibUI](https://vibui.dev/?utm_source=ai_product_index&utm_medium=github&utm_campaign=dec25_launch) - 5,100+ production-ready UI, website, animated background, and AI video prompts for Claude, Cursor, v0, Lovable, Bolt, and Windsurf (free samples; one-time plans from $9.99)
 
 ## Education
 
